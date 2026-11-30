@@ -1,0 +1,82 @@
+{
+  "BetaSet-1": {
+    "id": "BetaSet-1",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Gingerbrave",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/Set%200__GingerBrave%202.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Gingerbrave - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-2": {
+    "id": "BetaSet-2",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Strawberry Cookie",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/Set%200__Strawberry%20Cookie2.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Strawberry Cookie - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-3": {
+    "id": "BetaSet-3",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Wizard Cookie",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/Set%200__Wizard%20Cookie2.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Wizard Cookie - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-4": {
+    "id": "BetaSet-4",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Pancake Cookie",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/Set%200__Pancake%20Cookie2.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pancake Cookie - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-5": {
+    "id": "BetaSet-5",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Custard Cookie III",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/Set%200__Custard%20Cookie%20III%202.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Custard Cookie III  - Set 0",
+    "type": "Creature",
+    "cost": 0
+  }
+}
