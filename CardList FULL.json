@@ -78,5 +78,197 @@
     "name": "Custard Cookie III  - Set 0",
     "type": "Creature",
     "cost": 0
+  },
+  "BetaSet-6": {
+    "id": "BetaSet-6",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "C. Round",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/Set%200__C.%20Round2.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "C. Round  - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-7": {
+    "id": "BetaSet-7",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Werewire",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/Set%200__Werewire2.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Werewire  - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-8": {
+    "id": "BetaSet-8",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Froggit",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/Set%200__Froggit%202.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Froggit  - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-9": {
+    "id": "BetaSet-9",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Napstablook",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Napstablook%202.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Napstablook  - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-10": {
+    "id": "BetaSet-10",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Temmie",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Temmie2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Temmie  - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-11": {
+    "id": "BetaSet-11",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Ralsei",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Ralsei.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Ralsei  - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-12": {
+    "id": "BetaSet-12",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Metal Sonic",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Metal%20Sonic.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Metal Sonic  - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-13": {
+    "id": "BetaSet-13",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Moto Bug",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Moto%20Bug2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Moto Bug  - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-14": {
+    "id": "BetaSet-14",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Eggman",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Eggman%202.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Eggman  - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-15": {
+    "id": "BetaSet-15",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Crabmeat",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Crabmeat2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Crabmeat - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-16": {
+    "id": "BetaSet-16",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Buzz Bomber",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Buzz%20Bomber2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Buzz Bomber  - Set 0",
+    "type": "Creature",
+    "cost": 0
+  },
+  "BetaSet-17": {
+    "id": "BetaSet-17",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Yacker",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Yacker2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Yacker - Set 0",
+    "type": "Creature",
+    "cost": 0
   }
 }
