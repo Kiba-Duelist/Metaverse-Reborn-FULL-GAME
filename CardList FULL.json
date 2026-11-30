@@ -610,5 +610,226 @@
     "type": "Creature",
     "cost": 0,
     "Rarity": "Common"
+  },
+  "BetaSet-37": {
+    "id": "BetaSet-37",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Ash Salt Cookie",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Ash%20Salt%20Cookie2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Ash Salt Cookie - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Rare"
+  },
+  "BetaSet-38": {
+    "id": "BetaSet-38",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Espresso Cookie",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Espresso%20Cookie2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Espresso Cookie - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Rare"
+  },
+  "BetaSet-39": {
+    "id": "BetaSet-39",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Flowey",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Flowey2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Flowey - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Rare"
+  },
+  "BetaSet-40": {
+    "id": "BetaSet-40",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Papyrus",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Papyrus%202.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Papyrus - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Rare"
+  },
+  "BetaSet-41": {
+    "id": "BetaSet-41",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Real Knife",
+        "type": "Relic",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Real%20Knife.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Real Knife - Set 0",
+    "type": "Relic",
+    "cost": 0,
+    "Rarity": "Rare"
+  },
+  "BetaSet-42": {
+    "id": "BetaSet-42",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Death Egg",
+        "type": "Relic",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Death%20Egg.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Death Egg - Set 0",
+    "type": "Relic",
+    "cost": 0,
+    "Rarity": "Rare"
+  },
+  "BetaSet-43": {
+    "id": "BetaSet-43",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Chaos Emeralds",
+        "type": "Relic",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Chaos%20Emeralds2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Chaos Emeralds - Set 0",
+    "type": "Relic",
+    "cost": 0,
+    "Rarity": "Rare"
+  },
+  "BetaSet-44": {
+    "id": "BetaSet-44",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Leshy",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Leshy2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Leshy - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Rare"
+  },
+  "BetaSet-45": {
+    "id": "BetaSet-45",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Crown of Death",
+        "type": "Relic",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Crown%20of%20Death2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Crown of Death - Set 0",
+    "type": "Relic",
+    "cost": 0,
+    "Rarity": "Rare"
+  },
+  "BetaSet-46": {
+    "id": "BetaSet-46",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Elements of Harmony",
+        "type": "Relic",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Elements%20of%20Harmony2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Elements of Harmony - Set 0",
+    "type": "Relic",
+    "cost": 0,
+    "Rarity": "Rare"
+  },
+  "BetaSet-47": {
+    "id": "BetaSet-47",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Princess Luna",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Princess%20Luna2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Princess Luna - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Rare"
+  },
+  "BetaSet-48": {
+    "id": "BetaSet-48",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Yoshi",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Yoshi2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Yoshi - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Rare"
+  },
+  "BetaSet-49": {
+    "id": "BetaSet-49",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Super Star",
+        "type": "Relic",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Super%20Star2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Super Star - Set 0",
+    "type": "Relic",
+    "cost": 0,
+    "Rarity": "Rare"
   }
 }
