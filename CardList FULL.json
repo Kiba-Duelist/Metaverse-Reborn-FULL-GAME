@@ -98,7 +98,8 @@
     },
     "name": "C. Round  - Set 0",
     "type": "Creature",
-    "cost": 0
+    "cost": 0,
+    "Rarity": "Common"
   },
   "BetaSet-7": {
     "id": "BetaSet-7",
@@ -114,7 +115,8 @@
     },
     "name": "Werewire  - Set 0",
     "type": "Creature",
-    "cost": 0
+    "cost": 0,
+    "Rarity": "Common"
   },
   "BetaSet-8": {
     "id": "BetaSet-8",
@@ -130,7 +132,8 @@
     },
     "name": "Froggit  - Set 0",
     "type": "Creature",
-    "cost": 0
+    "cost": 0,
+    "Rarity": "Common"
   },
   "BetaSet-9": {
     "id": "BetaSet-9",
@@ -146,7 +149,8 @@
     },
     "name": "Napstablook  - Set 0",
     "type": "Creature",
-    "cost": 0
+    "cost": 0,
+    "Rarity": "Common"
   },
   "BetaSet-10": {
     "id": "BetaSet-10",
@@ -162,7 +166,8 @@
     },
     "name": "Temmie  - Set 0",
     "type": "Creature",
-    "cost": 0
+    "cost": 0,
+    "Rarity": "Common"
   },
   "BetaSet-11": {
     "id": "BetaSet-11",
@@ -178,7 +183,8 @@
     },
     "name": "Ralsei  - Set 0",
     "type": "Creature",
-    "cost": 0
+    "cost": 0,
+    "Rarity": "Common"
   },
   "BetaSet-12": {
     "id": "BetaSet-12",
@@ -194,7 +200,8 @@
     },
     "name": "Metal Sonic  - Set 0",
     "type": "Creature",
-    "cost": 0
+    "cost": 0,
+    "Rarity": "Common"
   },
   "BetaSet-13": {
     "id": "BetaSet-13",
@@ -210,7 +217,8 @@
     },
     "name": "Moto Bug  - Set 0",
     "type": "Creature",
-    "cost": 0
+    "cost": 0,
+    "Rarity": "Common"
   },
   "BetaSet-14": {
     "id": "BetaSet-14",
@@ -226,7 +234,8 @@
     },
     "name": "Eggman  - Set 0",
     "type": "Creature",
-    "cost": 0
+    "cost": 0,
+    "Rarity": "Common"
   },
   "BetaSet-15": {
     "id": "BetaSet-15",
@@ -242,7 +251,8 @@
     },
     "name": "Crabmeat - Set 0",
     "type": "Creature",
-    "cost": 0
+    "cost": 0,
+    "Rarity": "Common"
   },
   "BetaSet-16": {
     "id": "BetaSet-16",
@@ -258,7 +268,8 @@
     },
     "name": "Buzz Bomber  - Set 0",
     "type": "Creature",
-    "cost": 0
+    "cost": 0,
+    "Rarity": "Common"
   },
   "BetaSet-17": {
     "id": "BetaSet-17",
@@ -274,6 +285,330 @@
     },
     "name": "Yacker - Set 0",
     "type": "Creature",
-    "cost": 0
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-18": {
+    "id": "BetaSet-18",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Scamp",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Scamp2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Scamp  - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-19": {
+    "id": "BetaSet-19",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Archer",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Archer2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Archer - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-20": {
+    "id": "BetaSet-20",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Summoner",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Summoner%202.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Summoner - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-21": {
+    "id": "BetaSet-21",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Ratau",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Ratau2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Ratau - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-22": {
+    "id": "BetaSet-22",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Scout",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Scout%202.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Scout - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-23": {
+    "id": "BetaSet-23",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Chaser Worm",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Chaser%20Worm2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Chaser Worm - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-24": {
+    "id": "BetaSet-24",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Hopper",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Hopper%202.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Hopper - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-25": {
+    "id": "BetaSet-25",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Explosive Jellyfish",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Explosive%20Jellyfish2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Explosive Jellyfish - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-26": {
+    "id": "BetaSet-26",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Spike",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Spike2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Spike - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-27": {
+    "id": "BetaSet-27",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Apple Bloom",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Apple%20Bloom2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Apple Bloom - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-28": {
+    "id": "BetaSet-28",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Scootaloo",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Scootaloo%202.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Scootaloo - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-29": {
+    "id": "BetaSet-29",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Sweetie Belle",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Sweetie%20Belle2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sweetie Belle - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-30": {
+    "id": "BetaSet-30",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Derpy",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Derpy2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Derpy - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-31": {
+    "id": "BetaSet-31",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Goomba",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/Set%200__Goomba%202.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Goomba - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-32": {
+    "id": "BetaSet-32",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Koopa Troopa",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Koopa%20Troopa2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Koopa Troopa - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-33": {
+    "id": "BetaSet-33",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Piranha Plant",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Piranha%20Plant2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Piranha Plant - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-34": {
+    "id": "BetaSet-34",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Super Mushroom",
+        "type": "Relic",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Super%20Mushroom2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Super Mushroom - Set 0",
+    "type": "Relic",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-35": {
+    "id": "BetaSet-35",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Toad",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Toad2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Toad - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
+  },
+  "BetaSet-36": {
+    "id": "BetaSet-36",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Hammer Bro",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Hammer%20Bro2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Hammer Bro - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Common"
   }
 }
