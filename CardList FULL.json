@@ -831,5 +831,515 @@
     "type": "Relic",
     "cost": 0,
     "Rarity": "Rare"
+  },
+  "BetaSet-50": {
+    "id": "BetaSet-50",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Shadow Milk Cookie",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Shadow%20Milk%20Cookie%20(1).png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Shadow Milk Cookie - Set 0",
+    "type": false,
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-51": {
+    "id": "BetaSet-51",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Pure Vanilla Cookie",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Pure%20Vanilla%20Cookie.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pure Vanilla Cookie - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-52": {
+    "id": "BetaSet-52",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "White Lily Cookie",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__White%20Lilly%20Cookie2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "White Lily Cookie - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-53": {
+    "id": "BetaSet-53",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Silent Salt Cookie",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Silent%20Salt%20Cookie2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Silent Salt Cookie - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-54": {
+    "id": "BetaSet-54",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Burning Spice Cookie",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Burning%20Spice%20Cookie2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Burning Spice Cookie - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-55": {
+    "id": "BetaSet-55",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Sans",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Sans2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sans - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-56": {
+    "id": "BetaSet-56",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Chara",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Chara2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Chara - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-57": {
+    "id": "BetaSet-57",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "The Roaring Knight",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__THE%20ROARING%20KNIGHT2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "The Knight - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-58": {
+    "id": "BetaSet-58",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Jevil",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Jevil2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Jevil - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-59": {
+    "id": "BetaSet-59",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Asriel Dreemurr",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Asriel%20Dreemurr2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Asriel - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-60": {
+    "id": "BetaSet-60",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Sonic The Hedgehog",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Sonic%20the%20Hedgehog2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sonic - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-61": {
+    "id": "BetaSet-61",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Tails",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Tails2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Tails - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-62": {
+    "id": "BetaSet-62",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Knuckles",
+        "type": false,
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Knuckles2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Knuckles - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-63": {
+    "id": "BetaSet-63",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Shadow The Hedgehog",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Shadow.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Shadow - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-64": {
+    "id": "BetaSet-64",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Amy",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Amy2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Amy - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-65": {
+    "id": "BetaSet-65",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "The Lamb",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__The%20Lamb2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "The Lamb - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-66": {
+    "id": "BetaSet-66",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Narinder",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Narinder.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Narinder - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-67": {
+    "id": "BetaSet-67",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Leshy",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Leshy%20Awaken2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Leshy — Awaken - Set 0",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-68": {
+    "id": "BetaSet-68",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "The Goat",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__The%20Goat2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "The Goat - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-69": {
+    "id": "BetaSet-69",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Twilight Sparkle",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Twilight%20Sparkle2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Twilight Sparkle - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-70": {
+    "id": "BetaSet-70",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Rainbow Dash",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Rainbow%20dash2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Rainbow Dash - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-71": {
+    "id": "BetaSet-71",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Pinkie Pie",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Pinkie%20Pie2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pinkie Pie - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-72": {
+    "id": "BetaSet-72",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Applejack",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Applejack2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Applejack - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-73": {
+    "id": "BetaSet-73",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Rarity",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Rarity2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Rarity - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-74": {
+    "id": "BetaSet-74",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Fluttershy",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Fluttershy2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Fluttershy - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-75": {
+    "id": "BetaSet-75",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Princess Peach",
+        "type": false,
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Princess%20Peach2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Princess Peach - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-76": {
+    "id": "BetaSet-76",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Bowser",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Bowser2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Bowser - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-77": {
+    "id": "BetaSet-77",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Mario",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Mario2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mario - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-78": {
+    "id": "BetaSet-78",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Luigi",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Luigi2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Luigi - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
+  },
+  "BetaSet-79": {
+    "id": "BetaSet-79",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Bowser Jr.",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Bowser%20Jr.2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Bowser Jr. - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Super Rare"
   }
 }
