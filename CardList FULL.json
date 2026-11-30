@@ -845,7 +845,7 @@
       }
     },
     "name": "Shadow Milk Cookie - Set 0",
-    "type": false,
+    "type": "Creature",
     "cost": 0,
     "Rarity": "Super Rare"
   },
@@ -1341,5 +1341,192 @@
     "type": "Creature",
     "cost": 0,
     "Rarity": "Super Rare"
+  },
+  "BetaSet-80": {
+    "id": "BetaSet-80",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Shadow Milk Cookie",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Shadow%20Milk%20Awaken3.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Shadow Milk Cookie  Awaken - Set 0",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Mythic Rare"
+  },
+  "BetaSet-81": {
+    "id": "BetaSet-81",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Pure Vanilla Cookie",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Pure%20Vanilla%20Awaken2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pure Vanilla Cookie  Awaken - Set 0",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Mythic Rare"
+  },
+  "BetaSet-82": {
+    "id": "BetaSet-82",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "White Lilly Cookie",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__White%20Lilly%20Awaken2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "White Lilly Cookie  Awaken - Set 0",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Mythic Rare"
+  },
+  "BetaSet-83": {
+    "id": "BetaSet-83",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Absolute God of Hyperdeath",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Asriel%20Awaken2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "God of Hyperdeath - Set 0",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Mythic Rare"
+  },
+  "BetaSet-84": {
+    "id": "BetaSet-84",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Neo Metal Sonic",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Neo%20Metal%20Sonic2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Neo Metal Sonic - Set 0",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Mythic Rare"
+  },
+  "BetaSet-85": {
+    "id": "BetaSet-85",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Super Sonic",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Super%20Sonic2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Super Sonic - Set 0",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Mythic Rare"
+  },
+  "BetaSet-86": {
+    "id": "BetaSet-86",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Narinder",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Narinder%20Awaken2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Narinder  Awaken - Set 0",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Mythic Rare"
+  },
+  "BetaSet-87": {
+    "id": "BetaSet-87",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Princess Celestia",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Princess%20Celestia2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Princess Celestia - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Mythic Rare"
+  },
+  "BetaSet-88": {
+    "id": "BetaSet-88",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Nightmare Moon",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Nightmare%20Moon2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Nightmare Moon - Set 0",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Mythic Rare"
+  },
+  "BetaSet-89": {
+    "id": "BetaSet-89",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Invincible Mario",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Invincible%20Mario2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Invincible Mario - Set 0",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Mythic Rare"
+  },
+  "BetaSet-90": {
+    "id": "BetaSet-90",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Dry Bowser",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Bowser%20Awaken2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Dry Bowser - Set 0",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Mythic Rare"
   }
 }
