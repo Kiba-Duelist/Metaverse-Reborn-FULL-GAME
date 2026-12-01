@@ -3,10 +3,10 @@
   "menuBackgroundImage": "https://github.com/Kiba-Duelist/Metaverse-Reborn/blob/main/37b73b6e2e7ed047019963b8d2235a8d.png?raw=true",
   "defaultRessources": {
     "backgrounds": [],
-    "decksUrl": ""
+    "decksUrl": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/Starter%20Decks.json"
   },
   "customHelp": "",
-  "cardRotation": "90",
+  "cardRotation": "-90",
   "cards": {
     "dataUrl": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/CardList%20FULL.json",
     "cardBack": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn/refs/heads/main/Lorcana_Card_Back.png"
