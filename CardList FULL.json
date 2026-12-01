@@ -14,7 +14,8 @@
     "name": "Gingerbrave - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Cookie Run"
   },
   "BetaSet-2": {
     "id": "BetaSet-2",
@@ -31,7 +32,8 @@
     "name": "Strawberry Cookie - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Cookie Run"
   },
   "BetaSet-3": {
     "id": "BetaSet-3",
@@ -48,7 +50,8 @@
     "name": "Wizard Cookie - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Cookie Run"
   },
   "BetaSet-4": {
     "id": "BetaSet-4",
@@ -65,7 +68,8 @@
     "name": "Pancake Cookie - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Cookie Run"
   },
   "BetaSet-5": {
     "id": "BetaSet-5",
@@ -82,7 +86,8 @@
     "name": "Custard Cookie III  - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Cookie Run"
   },
   "BetaSet-6": {
     "id": "BetaSet-6",
@@ -99,7 +104,8 @@
     "name": "C. Round  - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Deltarune"
   },
   "BetaSet-7": {
     "id": "BetaSet-7",
@@ -116,7 +122,8 @@
     "name": "Werewire  - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Deltarune"
   },
   "BetaSet-8": {
     "id": "BetaSet-8",
@@ -133,7 +140,8 @@
     "name": "Froggit  - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Undertale"
   },
   "BetaSet-9": {
     "id": "BetaSet-9",
@@ -150,7 +158,8 @@
     "name": "Napstablook  - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Undertale"
   },
   "BetaSet-10": {
     "id": "BetaSet-10",
@@ -167,7 +176,8 @@
     "name": "Temmie  - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Undertale"
   },
   "BetaSet-11": {
     "id": "BetaSet-11",
@@ -184,7 +194,8 @@
     "name": "Ralsei  - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Deltarune"
   },
   "BetaSet-12": {
     "id": "BetaSet-12",
@@ -201,7 +212,8 @@
     "name": "Metal Sonic  - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-13": {
     "id": "BetaSet-13",
@@ -218,7 +230,8 @@
     "name": "Moto Bug  - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-14": {
     "id": "BetaSet-14",
@@ -235,7 +248,8 @@
     "name": "Eggman  - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-15": {
     "id": "BetaSet-15",
@@ -252,7 +266,8 @@
     "name": "Crabmeat - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-16": {
     "id": "BetaSet-16",
@@ -269,7 +284,8 @@
     "name": "Buzz Bomber  - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-17": {
     "id": "BetaSet-17",
@@ -286,7 +302,8 @@
     "name": "Yacker - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-18": {
     "id": "BetaSet-18",
@@ -303,7 +320,8 @@
     "name": "Scamp  - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-19": {
     "id": "BetaSet-19",
@@ -320,7 +338,8 @@
     "name": "Archer - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-20": {
     "id": "BetaSet-20",
@@ -337,7 +356,8 @@
     "name": "Summoner - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-21": {
     "id": "BetaSet-21",
@@ -354,7 +374,8 @@
     "name": "Ratau - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-22": {
     "id": "BetaSet-22",
@@ -371,7 +392,8 @@
     "name": "Scout - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-23": {
     "id": "BetaSet-23",
@@ -388,7 +410,8 @@
     "name": "Chaser Worm - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-24": {
     "id": "BetaSet-24",
@@ -405,7 +428,8 @@
     "name": "Hopper - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-25": {
     "id": "BetaSet-25",
@@ -422,7 +446,8 @@
     "name": "Explosive Jellyfish - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-26": {
     "id": "BetaSet-26",
@@ -439,7 +464,8 @@
     "name": "Spike - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "My Little Pony"
   },
   "BetaSet-27": {
     "id": "BetaSet-27",
@@ -456,7 +482,8 @@
     "name": "Apple Bloom - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "My Little Pony"
   },
   "BetaSet-28": {
     "id": "BetaSet-28",
@@ -473,7 +500,8 @@
     "name": "Scootaloo - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "My Little Pony"
   },
   "BetaSet-29": {
     "id": "BetaSet-29",
@@ -490,7 +518,8 @@
     "name": "Sweetie Belle - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "My Little Pony"
   },
   "BetaSet-30": {
     "id": "BetaSet-30",
@@ -507,7 +536,8 @@
     "name": "Derpy - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "My Little Pony"
   },
   "BetaSet-31": {
     "id": "BetaSet-31",
@@ -524,7 +554,8 @@
     "name": "Goomba - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Super Mario"
   },
   "BetaSet-32": {
     "id": "BetaSet-32",
@@ -541,7 +572,8 @@
     "name": "Koopa Troopa - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Super Mario"
   },
   "BetaSet-33": {
     "id": "BetaSet-33",
@@ -558,7 +590,8 @@
     "name": "Piranha Plant - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Super Mario"
   },
   "BetaSet-34": {
     "id": "BetaSet-34",
@@ -575,7 +608,8 @@
     "name": "Super Mushroom - Set 0",
     "type": "Relic",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Super Mario"
   },
   "BetaSet-35": {
     "id": "BetaSet-35",
@@ -592,7 +626,8 @@
     "name": "Toad - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Super Mario"
   },
   "BetaSet-36": {
     "id": "BetaSet-36",
@@ -609,7 +644,8 @@
     "name": "Hammer Bro - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Common"
+    "Rarity": "Common",
+    "Meta": "Super Mario"
   },
   "BetaSet-37": {
     "id": "BetaSet-37",
@@ -626,7 +662,8 @@
     "name": "Ash Salt Cookie - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Rare"
+    "Rarity": "Rare",
+    "Meta": "Cookie Run"
   },
   "BetaSet-38": {
     "id": "BetaSet-38",
@@ -643,7 +680,8 @@
     "name": "Espresso Cookie - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Rare"
+    "Rarity": "Rare",
+    "Meta": "Cookie Run"
   },
   "BetaSet-39": {
     "id": "BetaSet-39",
@@ -660,7 +698,8 @@
     "name": "Flowey - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Rare"
+    "Rarity": "Rare",
+    "Meta": "Undertale"
   },
   "BetaSet-40": {
     "id": "BetaSet-40",
@@ -677,7 +716,8 @@
     "name": "Papyrus - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Rare"
+    "Rarity": "Rare",
+    "Meta": "Undertale"
   },
   "BetaSet-41": {
     "id": "BetaSet-41",
@@ -711,7 +751,8 @@
     "name": "Death Egg - Set 0",
     "type": "Relic",
     "cost": 0,
-    "Rarity": "Rare"
+    "Rarity": "Rare",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-43": {
     "id": "BetaSet-43",
@@ -728,7 +769,8 @@
     "name": "Chaos Emeralds - Set 0",
     "type": "Relic",
     "cost": 0,
-    "Rarity": "Rare"
+    "Rarity": "Rare",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-44": {
     "id": "BetaSet-44",
@@ -745,7 +787,8 @@
     "name": "Leshy - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Rare"
+    "Rarity": "Rare",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-45": {
     "id": "BetaSet-45",
@@ -762,7 +805,8 @@
     "name": "Crown of Death - Set 0",
     "type": "Relic",
     "cost": 0,
-    "Rarity": "Rare"
+    "Rarity": "Rare",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-46": {
     "id": "BetaSet-46",
@@ -779,7 +823,8 @@
     "name": "Elements of Harmony - Set 0",
     "type": "Relic",
     "cost": 0,
-    "Rarity": "Rare"
+    "Rarity": "Rare",
+    "Meta": "My Little Pony"
   },
   "BetaSet-47": {
     "id": "BetaSet-47",
@@ -796,7 +841,8 @@
     "name": "Princess Luna - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Rare"
+    "Rarity": "Rare",
+    "Meta": "My Little Pony"
   },
   "BetaSet-48": {
     "id": "BetaSet-48",
@@ -813,7 +859,8 @@
     "name": "Yoshi - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Rare"
+    "Rarity": "Rare",
+    "Meta": "Super Mario"
   },
   "BetaSet-49": {
     "id": "BetaSet-49",
@@ -830,7 +877,8 @@
     "name": "Super Star - Set 0",
     "type": "Relic",
     "cost": 0,
-    "Rarity": "Rare"
+    "Rarity": "Rare",
+    "Meta": "Super Mario"
   },
   "BetaSet-50": {
     "id": "BetaSet-50",
@@ -847,7 +895,8 @@
     "name": "Shadow Milk Cookie - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Cookie Run"
   },
   "BetaSet-51": {
     "id": "BetaSet-51",
@@ -864,7 +913,8 @@
     "name": "Pure Vanilla Cookie - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Cookie Run"
   },
   "BetaSet-52": {
     "id": "BetaSet-52",
@@ -881,7 +931,8 @@
     "name": "White Lily Cookie - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Cookie Run"
   },
   "BetaSet-53": {
     "id": "BetaSet-53",
@@ -898,7 +949,8 @@
     "name": "Silent Salt Cookie - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Cookie Run"
   },
   "BetaSet-54": {
     "id": "BetaSet-54",
@@ -915,7 +967,8 @@
     "name": "Burning Spice Cookie - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Cookie Run"
   },
   "BetaSet-55": {
     "id": "BetaSet-55",
@@ -932,7 +985,8 @@
     "name": "Sans - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Undertale"
   },
   "BetaSet-56": {
     "id": "BetaSet-56",
@@ -949,7 +1003,8 @@
     "name": "Chara - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Undertale"
   },
   "BetaSet-57": {
     "id": "BetaSet-57",
@@ -966,7 +1021,8 @@
     "name": "The Knight - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Deltarune"
   },
   "BetaSet-58": {
     "id": "BetaSet-58",
@@ -983,7 +1039,8 @@
     "name": "Jevil - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Deltarune"
   },
   "BetaSet-59": {
     "id": "BetaSet-59",
@@ -1000,7 +1057,8 @@
     "name": "Asriel - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Undertale"
   },
   "BetaSet-60": {
     "id": "BetaSet-60",
@@ -1017,7 +1075,8 @@
     "name": "Sonic - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-61": {
     "id": "BetaSet-61",
@@ -1034,7 +1093,8 @@
     "name": "Tails - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-62": {
     "id": "BetaSet-62",
@@ -1051,7 +1111,8 @@
     "name": "Knuckles - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-63": {
     "id": "BetaSet-63",
@@ -1068,7 +1129,8 @@
     "name": "Shadow - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-64": {
     "id": "BetaSet-64",
@@ -1085,7 +1147,8 @@
     "name": "Amy - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-65": {
     "id": "BetaSet-65",
@@ -1102,7 +1165,8 @@
     "name": "The Lamb - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-66": {
     "id": "BetaSet-66",
@@ -1119,7 +1183,8 @@
     "name": "Narinder - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-67": {
     "id": "BetaSet-67",
@@ -1136,7 +1201,8 @@
     "name": "Leshy — Awaken - Set 0",
     "type": "Extra Deck",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-68": {
     "id": "BetaSet-68",
@@ -1153,7 +1219,8 @@
     "name": "The Goat - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-69": {
     "id": "BetaSet-69",
@@ -1170,7 +1237,8 @@
     "name": "Twilight Sparkle - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "My Little Pony"
   },
   "BetaSet-70": {
     "id": "BetaSet-70",
@@ -1187,7 +1255,8 @@
     "name": "Rainbow Dash - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "My Little Pony"
   },
   "BetaSet-71": {
     "id": "BetaSet-71",
@@ -1204,7 +1273,8 @@
     "name": "Pinkie Pie - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "My Little Pony"
   },
   "BetaSet-72": {
     "id": "BetaSet-72",
@@ -1238,7 +1308,8 @@
     "name": "Rarity - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "My Little Pony"
   },
   "BetaSet-74": {
     "id": "BetaSet-74",
@@ -1255,7 +1326,8 @@
     "name": "Fluttershy - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "My Little Pony"
   },
   "BetaSet-75": {
     "id": "BetaSet-75",
@@ -1272,7 +1344,8 @@
     "name": "Princess Peach - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Super Mario"
   },
   "BetaSet-76": {
     "id": "BetaSet-76",
@@ -1289,7 +1362,8 @@
     "name": "Bowser - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Super Mario"
   },
   "BetaSet-77": {
     "id": "BetaSet-77",
@@ -1306,7 +1380,8 @@
     "name": "Mario - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Super Mario"
   },
   "BetaSet-78": {
     "id": "BetaSet-78",
@@ -1323,7 +1398,8 @@
     "name": "Luigi - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Super Mario"
   },
   "BetaSet-79": {
     "id": "BetaSet-79",
@@ -1340,7 +1416,8 @@
     "name": "Bowser Jr. - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Super Rare"
+    "Rarity": "Super Rare",
+    "Meta": "Super Mario"
   },
   "BetaSet-80": {
     "id": "BetaSet-80",
@@ -1357,7 +1434,8 @@
     "name": "Shadow Milk Cookie  Awaken - Set 0",
     "type": "Extra Deck",
     "cost": 0,
-    "Rarity": "Mythic Rare"
+    "Rarity": "Mythic Rare",
+    "Meta": "Cookie Run"
   },
   "BetaSet-81": {
     "id": "BetaSet-81",
@@ -1374,7 +1452,8 @@
     "name": "Pure Vanilla Cookie  Awaken - Set 0",
     "type": "Extra Deck",
     "cost": 0,
-    "Rarity": "Mythic Rare"
+    "Rarity": "Mythic Rare",
+    "Meta": "Cookie Run"
   },
   "BetaSet-82": {
     "id": "BetaSet-82",
@@ -1391,7 +1470,8 @@
     "name": "White Lilly Cookie  Awaken - Set 0",
     "type": "Extra Deck",
     "cost": 0,
-    "Rarity": "Mythic Rare"
+    "Rarity": "Mythic Rare",
+    "Meta": "Cookie Run"
   },
   "BetaSet-83": {
     "id": "BetaSet-83",
@@ -1408,7 +1488,8 @@
     "name": "God of Hyperdeath - Set 0",
     "type": "Extra Deck",
     "cost": 0,
-    "Rarity": "Mythic Rare"
+    "Rarity": "Mythic Rare",
+    "Meta": "Undertale"
   },
   "BetaSet-84": {
     "id": "BetaSet-84",
@@ -1425,7 +1506,8 @@
     "name": "Neo Metal Sonic - Set 0",
     "type": "Extra Deck",
     "cost": 0,
-    "Rarity": "Mythic Rare"
+    "Rarity": "Mythic Rare",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-85": {
     "id": "BetaSet-85",
@@ -1442,7 +1524,8 @@
     "name": "Super Sonic - Set 0",
     "type": "Extra Deck",
     "cost": 0,
-    "Rarity": "Mythic Rare"
+    "Rarity": "Mythic Rare",
+    "Meta": "Sonic The Hedgehog"
   },
   "BetaSet-86": {
     "id": "BetaSet-86",
@@ -1459,7 +1542,8 @@
     "name": "Narinder  Awaken - Set 0",
     "type": "Extra Deck",
     "cost": 0,
-    "Rarity": "Mythic Rare"
+    "Rarity": "Mythic Rare",
+    "Meta": "Cult Of The Lamb"
   },
   "BetaSet-87": {
     "id": "BetaSet-87",
@@ -1476,7 +1560,8 @@
     "name": "Princess Celestia - Set 0",
     "type": "Creature",
     "cost": 0,
-    "Rarity": "Mythic Rare"
+    "Rarity": "Mythic Rare",
+    "Meta": "My Little Pony"
   },
   "BetaSet-88": {
     "id": "BetaSet-88",
@@ -1493,7 +1578,8 @@
     "name": "Nightmare Moon - Set 0",
     "type": "Extra Deck",
     "cost": 0,
-    "Rarity": "Mythic Rare"
+    "Rarity": "Mythic Rare",
+    "Meta": "My Little Pony"
   },
   "BetaSet-89": {
     "id": "BetaSet-89",
@@ -1510,7 +1596,8 @@
     "name": "Invincible Mario - Set 0",
     "type": "Extra Deck",
     "cost": 0,
-    "Rarity": "Mythic Rare"
+    "Rarity": "Mythic Rare",
+    "Meta": "Super Mario"
   },
   "BetaSet-90": {
     "id": "BetaSet-90",
@@ -1527,6 +1614,223 @@
     "name": "Dry Bowser - Set 0",
     "type": "Extra Deck",
     "cost": 0,
-    "Rarity": "Mythic Rare"
+    "Rarity": "Mythic Rare",
+    "Meta": "Super Mario"
+  },
+  "BetaSet-91": {
+    "id": "BetaSet-91",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "GingerBrave IR",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Gingerbrave%20IR2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "GingerBrave IR - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "",
+    "Meta": "Cookie Run"
+  },
+  "BetaSet-92": {
+    "id": "BetaSet-92",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Shadow Milk Cookie",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Shadow%20Milk%20Awaken%20IR.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Shadow Milk Cookie Awaken IR - Set 0",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Illustration Rare",
+    "Meta": "Cookie Run"
+  },
+  "BetaSet-93": {
+    "id": "BetaSet-93",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "The Roaring Knight",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__THE%20ROARING%20KNIGHT%20IR2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "The Knight IR - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Illustration Rare",
+    "Meta": "Deltarune"
+  },
+  "BetaSet-94": {
+    "id": "BetaSet-94",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Sans",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Sans%20IR2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sans IR - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Illustration Rare",
+    "Meta": "Undertale"
+  },
+  "BetaSet-95": {
+    "id": "BetaSet-95",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Super Sonic",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Super%20Sonic%20IR2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Super Sonic IR - Set 0",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Illustration Rare",
+    "Meta": "Sonic The Hedgehog"
+  },
+  "BetaSet-96": {
+    "id": "BetaSet-96",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Shadow IR",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Shadow%20IR2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Shadow IR - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Illustration Rare",
+    "Meta": "Sonic The Hedgehog"
+  },
+  "BetaSet-97": {
+    "id": "BetaSet-97",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Narinder",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Narinder%20IR3.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Narinder IR - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Illustration Rare",
+    "Meta": "Cult Of The Lamb"
+  },
+  "BetaSet-98": {
+    "id": "BetaSet-98",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "The Lamb",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__The%20Lamb%20IR2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "The Lamb IR - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Illustration Rare",
+    "Meta": "Cult Of The Lamb"
+  },
+  "BetaSet-99": {
+    "id": "BetaSet-99",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Nightmare Moon",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Nightmare%20Moon2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Nightmare Moon IR - Set 0",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Illustration Rare",
+    "Meta": "My Little Pony"
+  },
+  "BetaSet-100": {
+    "id": "BetaSet-100",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Twilight Sparkle",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Twilight%20Sparkle%20IR2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Twilight Sparkle IR - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Illustration Rare",
+    "Meta": "My Little Pony"
+  },
+  "BetaSet-101": {
+    "id": "BetaSet-101",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Bowser",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Bowser%20IR2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Bowser IR - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Illustration Rare",
+    "Meta": "Super Mario"
+  },
+  "BetaSet-102": {
+    "id": "BetaSet-102",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Mario",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Set%200__Mario%20IR2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mario IR - Set 0",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Illustration Rare",
+    "Meta": "Super Mario"
   }
 }
