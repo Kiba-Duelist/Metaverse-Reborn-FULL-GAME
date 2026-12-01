@@ -14,7 +14,8 @@
   "deckBuilding": {
     "mainFilters": [
       "type",
-      "Rarity"
+      "Rarity",
+      "Meta"
     ],
     "formats": [
       {
