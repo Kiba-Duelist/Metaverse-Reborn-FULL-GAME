@@ -1832,5 +1832,311 @@
     "cost": 0,
     "Rarity": "Illustration Rare",
     "Meta": "Super Mario"
+  },
+  "BS-Sonic-1": {
+    "id": "BS-Sonic-1",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Sonic The Hedgehog",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Sonic__Sonic2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sonic The Hedgehog - BetaDX",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Sonic The Hedgehog"
+  },
+  "BS-Sonic-2": {
+    "id": "BS-Sonic-2",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Tails",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Sonic__Tails2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Tails - BetaDX",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Sonic The Hedgehog"
+  },
+  "BS-Sonic-3": {
+    "id": "BS-Sonic-3",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Knuckles",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Sonic__Knuckles2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Knuckles - BetaDX",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Sonic The Hedgehog"
+  },
+  "BS-Sonic-4": {
+    "id": "BS-Sonic-4",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Dr. Eggman",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Sonic__Dr.%20Eggman2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Dr. Eggman - BetaDX",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Sonic The Hedgehog"
+  },
+  "BS-Sonic-5": {
+    "id": "BS-Sonic-5",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Amy Rose",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Sonic__Amy%20Rose2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Amy Rose - BetaDX",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Sonic The Hedgehog"
+  },
+  "BS-Sonic-6": {
+    "id": "BS-Sonic-6",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Metal Sonic",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Sonic__Metal%20Sonic2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Metal Sonic - BetaDX",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Sonic The Hedgehog"
+  },
+  "BS-Sonic-7": {
+    "id": "BS-Sonic-7",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Shadow The Hedgehog",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Sonic__Shadow2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Shadow - BetaDX",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Sonic The Hedgehog"
+  },
+  "BS-Sonic-8": {
+    "id": "BS-Sonic-8",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Death Egg",
+        "type": "Relic",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Sonic__Death%20Egg2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Death Egg - BetaDX",
+    "type": "Relic",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Sonic The Hedgehog"
+  },
+  "BS-Sonic-9": {
+    "id": "BS-Sonic-9",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Chaos Emeralds",
+        "type": "Relic",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Sonic__Chaos%20Emeralds2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Chaos Emeralds - BetaDX",
+    "type": "Relic",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Sonic The Hedgehog"
+  },
+  "BS-Sonic-10": {
+    "id": "BS-Sonic-10",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Super Sonic",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Sonic__Super%20Sonic2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Super Sonic - BetaDX",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Sonic The Hedgehog"
+  },
+  "Promo-1": {
+    "id": "Promo-1",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Across The New Game",
+        "type": "Relic",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Promos__Across%20The%20New%20Game2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Across The New Game",
+    "type": "Relic",
+    "cost": 0,
+    "Rarity": "Promo",
+    "Meta": "Metaverse Reborn"
+  },
+  "Promo-2": {
+    "id": "Promo-2",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "The Collector",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Promos__The%20Collector2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "The Collector - Promo",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Promo",
+    "Meta": "The Owl House"
+  },
+  "Promo-3": {
+    "id": "Promo-3",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Infinite",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Promos__Infinite2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Infinite - Promo",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Promo",
+    "Meta": "Sonic The Hedgehog"
+  },
+  "Promo-4": {
+    "id": "Promo-4",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Herborine",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Promos__Herobrine2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Herborine - Promo",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Promo",
+    "Meta": "Minecraft"
+  },
+  "Promo-5": {
+    "id": "Promo-5",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Meta Knight",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Promos__Meta%20Knight2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Meta Knight - Promo",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Promo",
+    "Meta": "Kirby"
+  },
+  "Promo-6": {
+    "id": "Promo-6",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Ren Amamiya",
+        "type": "Creature",
+        "cost": 0,
+        "image": "",
+        "isHorizontal": false
+      }
+    },
+    "name": "Ren Amamiya - Promo",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Promo",
+    "Meta": "Persona 5"
+  },
+  "Promo-7": {
+    "id": "Promo-7",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Promo-7",
+        "type": "Relic",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/Promos__SONIC%20VS%20MARIO2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sonic VS Mario",
+    "type": "Relic",
+    "cost": 0,
+    "Rarity": "Promo",
+    "Meta": "Duo"
   }
 }
