@@ -1,0 +1,64 @@
+{
+  "title": "Sonic The Starter Deck",
+  "id": "11068dae-a266-4e14-88a8-4213069bf517",
+  "cardCount": 21,
+  "createdAt": "2026-11-30T19:42:27.902Z",
+  "lastModifiedAt": "2026-12-01T04:44:10.120Z",
+  "game": "Metaverse Reborn Online",
+  "format": [
+    "Classic"
+  ],
+  "deckList": {
+    "categoriesOrder": [
+      "Creature",
+      "Relic",
+      "Extra Deck"
+    ],
+    "Creature": [
+      {
+        "count": 2,
+        "id": "BS-Sonic-1"
+      },
+      {
+        "count": 3,
+        "id": "BS-Sonic-2"
+      },
+      {
+        "count": 4,
+        "id": "BS-Sonic-5"
+      },
+      {
+        "count": 2,
+        "id": "BS-Sonic-3"
+      },
+      {
+        "count": 2,
+        "id": "BS-Sonic-4"
+      },
+      {
+        "count": 2,
+        "id": "BS-Sonic-6"
+      },
+      {
+        "count": 2,
+        "id": "BS-Sonic-7"
+      }
+    ],
+    "Relic": [
+      {
+        "count": 1,
+        "id": "BS-Sonic-8"
+      },
+      {
+        "count": 2,
+        "id": "BS-Sonic-9"
+      }
+    ],
+    "Extra Deck": [
+      {
+        "count": 1,
+        "id": "BS-Sonic-10"
+      }
+    ]
+  }
+}
