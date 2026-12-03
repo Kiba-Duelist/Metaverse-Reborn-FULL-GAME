@@ -2013,6 +2013,186 @@
     "Rarity": "Deck Exclusive ",
     "Meta": "Sonic The Hedgehog"
   },
+  "BS-Mario-1": {
+    "id": "BS-Mario-1",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Mario",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Mario__Mario2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mario - BetaDX",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Super Mario"
+  },
+    "BS-Mario-2": {
+    "id": "BS-Mario-2",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Yoshi",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Mario__Yoshi2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Yoshi - BetaDX",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Super Mario"
+  },
+    "BS-Mario-3": {
+    "id": "BS-Mario-3",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Bowser",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Mario__Bowser2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Bowser - BetaDX",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Super Mario"
+  },
+    "BS-Mario-4": {
+    "id": "BS-Mario-4",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Luigi",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Mario__Luigi2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Luigi - BetaDX",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Super Mario"
+  },
+    "BS-Mario-5": {
+    "id": "BS-Mario-5",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Toad",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Mario__Toad2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Toad - BetaDX",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Super Mario"
+  },
+    "BS-Mario-6": {
+    "id": "BS-Mario-6",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Princess Peach",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Mario__Princess%20Peach2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Princess Peach - BetaDX",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Super Mario"
+  },
+  "BS-Mario-7": {
+    "id": "BS-Mario-7",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Goomba",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Mario__Goomba2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Goomba - BetaDX",
+    "type": "Creature",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Super Mario"
+  },
+  "BS-Mario-8": {
+    "id": "BS-Mario-8",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Super Mushroom",
+        "type": "Relic",
+        "cost": 0,
+        "image": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/S0%20SD%20Mario__Super%20Mushroom2.png",
+        "isHorizontal": false
+      }
+    },
+    "name": "Super Mushroom - BetaDX",
+    "type": "Relic",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Super Mario"
+  },
+  "BS-Mario-9": {
+    "id": "BS-Mario-9",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Super Star",
+        "type": "Relic",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Mario__Super%20Star2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Super Star - BetaDX",
+    "type": "Relic",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Super Mario"
+  },
+  "BS-Mario-10": {
+    "id": "BS-Mario-10",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Invincible Mario",
+        "type": "Extra Deck",
+        "cost": 0,
+        "image": "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/S0%20SD%20Mario__Invincible%20Mario2.png?raw=true",
+        "isHorizontal": false
+      }
+    },
+    "name": "Invincible Mario - BetaDX",
+    "type": "Extra Deck",
+    "cost": 0,
+    "Rarity": "Deck Exclusive ",
+    "Meta": "Super Mario"
+  },
   "Promo-1": {
     "id": "Promo-1",
     "isToken": false,
